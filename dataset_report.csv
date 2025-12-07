@@ -1,0 +1,4 @@
+class_thumb_side,labels_files,class_little_finger,class_pistol,class_back-slap,images,empty_labels,class_peace,split,class_default
+1114,5677,1053,732,1046,5677,459,871,train,921
+889,4244,734,569,809,4244,326,660,val,634
+103,589,120,84,104,589,0,102,test,78

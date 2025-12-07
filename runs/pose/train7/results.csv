@@ -1,0 +1,2 @@
+epoch,time,train/box_loss,train/pose_loss,train/kobj_loss,train/cls_loss,train/dfl_loss,metrics/precision(B),metrics/recall(B),metrics/mAP50(B),metrics/mAP50-95(B),metrics/precision(P),metrics/recall(P),metrics/mAP50(P),metrics/mAP50-95(P),val/box_loss,val/pose_loss,val/kobj_loss,val/cls_loss,val/dfl_loss,lr/pg0,lr/pg1,lr/pg2
+1,403.322,1.71881,6.59869,0.14446,2.34317,2.49984,0.88058,0.5587,0.69264,0.42758,0.7816,0.39791,0.41196,0.20857,1.62487,5.89586,0.02844,2.00468,2.14689,0.000301894,0.000301894,0.000301894
